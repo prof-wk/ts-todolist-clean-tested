@@ -1,0 +1,31 @@
+{
+  "name": "todolist-clean-tested",
+  "version": "1.0.0",
+  "main": "src/infrastructure/app.js",
+  "author": "prof-wk",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npx nodemon --exec npx ts-node src/infrastructure/app.ts",
+    "test": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "mongodb-memory-server": "^11.0.1",
+    "mongoose": "^9.2.1"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.3",
+    "@types/supertest": "^6.0.3",
+    "ejs-lint": "^2.0.1",
+    "supertest": "^7.2.2",
+    "vitest": "^4.0.18",
+    "typescript": "^5.9.3"
+  }
+}
